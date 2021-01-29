@@ -1,68 +1,41 @@
 # MVP List
-###  PinandNeedle, a Pinterest clone, is a social media platform that allows users to search, save, and share URLs, represented by images. Saved URL/images are referred to as pins. Users can organize their pins into groups called boards, follow other users, and discover new content on the home feed of pins. 
+### OkCroissant is a premium worlwide bread concierge that delivers bread from all over the world through a premium overnight international jet to your door. Users can sign up for an account and fill out a get-to-know-you form to find out what bread is better suited for them. Once the bread choices are presented, Users can click on the bread and see existing reviews on the bread and add them to cart.
 
-1. Hosting on Heroku (1 day 1/19/21)
-2. New account creation, login, and guest/demo login (2 days 1/21/21)
+1. Hosting on Heroku 
+
+2. New account creation, login, and guest/demo login 
     - Users can create accounts, sign in, and logout
       - Usernames must be minimum of 5 characters
       - Password must be minimum of 8 characters and include numbers and letters
     - Guest / demo users have full access to all functionality without creating an account
-3. Boards (1 day 1/22/21)
-    - Boards are containers for a subset of pins
-    - Boards can be saved, edited and deleted from the database (CRUD cycle)
-    - Users must create a board to save pins onto
-    - Board shows preview image of first 1-3 pins (if board has fewer than 3 images the board will show 0 (nothing saved yet), 1 or 2 images depending on number of pins)
-4. Pins (2 days 1/24/21)
-    - Pins are images which house a link
-    - Pins can be saved, edited and deleted from the database (CRUD cycle)
-      - Saving a pin:
-        - user must select or create a board in order to save a pin
-        - pin is saved with boardId, and the pin will appear on the specified board
-    - Initial feed - essentially an index page for all pins in the database
-      - Shows list of links represented by images in a grid layout
-      - Image height varies, but widths are uniform
-      - Links at the top of the page for home, user profile, and search bar
-      - On hover users can see:
-        - Shortened version of the destination link
-        - Dropdown list of the users boards 
-        - Button to save the pin
-      - On click the pin takes up the whole screen
-        - Shortened version of the destination link
-        - Dropdown list of the users' boards 
-        - Button to save the pin
-        - Description of the pin
-        - Option to follow the user who made the pin 
-        - If user clicks the image again there is a redirect to the link housed by the pin
-5. Follows (1 day 1/25/21)
-    - Users can follow other users
-    - When user A views the profile of user B, there is option to follow user B
-    - Following increments by 1 every time user A follows another user
-    - Num Following is a link that shows all users that user A follows
-      - Each user that user A follows has option to "unfollow"
-6. Profile (1 days 1/26/21)
-    - User show page with: 
-      - Shows user's name, their @username, and brief self provided description, limited to 140 characters 
-      - Includes an optional profile picture which users can upload 
-      - Edit profile option
-        - A form that pre-loads user info and allow users to resubmit their profile information to the database 
-    - User's boards shown below user info
-    - Add new pin: 
-      - User can import a pin directly by using a link
-    - Profile page has  with two toggle options - 
-      - Pins created by the user
-      - Pins saved by the user
-      - Pins saved by the user are organized into groups called boards 
-7. Discover/Search (3 days 1/29/21)
-    - Search bar at the top of the page
-    - Search terms matched against pin/board descriptions and names
-    - Discover allows infinite scroll
-8. Production README (.5 days 1/29/21)
-9. BONUS - Notifications
-    - When user saves a pin, a notification pops up telling the user that the pin has been saved
-    - User A notified if user B follows them
-    - User A notified if user B pins (saves) their pin
-10. BONUS - pins display video content instead of images
-    - Pins can show video instead of image
-11. BONUS - "More Like This". When user selects a pin, a carousel of pins shows below
-    - this requires adding a `tag` column to the pin table that categorizes pins
-    - pins with the same tag as the selected pin would be shown in this carousel
+
+3. Bread Profile 
+    - Users will be presented with a multi-page questionnaire that will give the website a better grasp of their bread criteria.
+    - Users will be required to fill out this questionnaire immediately after signing up.
+    - Restrict Users from accessing any other features of the website unless their profile is built.
+    - Once a User have completed their bread profile, they will be presented with a dashboard consisting of bread suggestions based off of their bread 
+      profile.
+    - Existing Users who have already previously filled out a Bread profile can go back to adjust their profiles. The bread suggestions will change 
+      accordingly.
+
+4. Bread Review (CRUD)
+    - Users can create and read reviews for an existing bread in the catalog. 
+    - Users will be restricted to only be able to edit and delete their reviews only.
+    - Users must be logged in and have a completed Bread Profile before writing a review.
+
+5. Cart (CRUD)
+   - User can add to a cart, update, and remove any existing bread in their cart.
+   - Users that are logged in can only access their own carts. 
+   - Users can checkout simply with a 'Checkout' button
+
+6. Production README.md 
+
+**BONUS 7. Likes 
+   - User can like the bread or existing reviews. 
+
+**BONUS 9. Bread Vendor 
+   - Users can sign up to be a 'Bread Vendor' and create their own listings of bread on OkCroissant. 
+   - Users can edit, delete existing listings on their shop.
+
+** 8. Search Feature 
+   - Users can search type words on the search engine and will be presented with breads that match the words the user typed.
