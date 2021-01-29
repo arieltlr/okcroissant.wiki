@@ -1,0 +1,1 @@
+Proposal must have a day-by-day breakdown for each individual. See sample proposal for clarification.
