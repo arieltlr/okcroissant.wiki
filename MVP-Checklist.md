@@ -9,7 +9,7 @@
       - Password must be minimum of 8 characters and include numbers and letters
     - Guest / demo users have full access to all functionality without creating an account
 
-3. Bread Profile (Due 02/02/2021)
+3. User Profile (Due 02/02/2021)
     - Users will be presented with a multi-page questionnaire that will give the website a better grasp of their bread criteria.
     - Users will be required to fill out this questionnaire immediately after signing up.
     - Restrict Users from accessing any other features of the website unless their profile is built.
@@ -18,10 +18,14 @@
     - Existing Users who have already previously filled out a Bread profile can go back to adjust their profiles. The bread suggestions will change 
       accordingly.
 
-4. Bread Review (CRUD) (Due 02/03/2021)
+4. Reviews (CRUD) (Due 02/03/2021)
     - Users can create and read reviews for an existing bread in the catalog. 
     - Users will be restricted to only be able to edit and delete their reviews only.
     - Users must be logged in and have a completed Bread Profile before writing a review.
+5. Breads 
+    - Show page for different breads.
+    - As bonus it is searchable by bread characteristics.
+    - Users can add a bread to their cart / or profile. 
 
 5. Cart (CRUD) (Due 02/04/2021)
    - User can add to a cart, update, and remove any existing bread in their cart.
