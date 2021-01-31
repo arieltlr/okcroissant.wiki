@@ -18,28 +18,28 @@
     - Existing Users who have already previously filled out a Bread profile can go back to adjust their profiles. The bread suggestions will change 
       accordingly.
 
-4. Reviews (CRUD) (Due 02/03/2021)
-    - Users can create and read reviews for an existing bread in the catalog. 
-    - Users will be restricted to only be able to edit and delete their reviews only.
-    - Users must be logged in and have a completed Bread Profile before writing a review.
-5. Breads 
+4. Breads 
     - Show page for different breads.
     - As bonus it is searchable by bread characteristics.
     - Users can add a bread to their cart / or profile. 
+5. Reviews (CRUD) (Due 02/03/2021)
+    - Users can create and read reviews for an existing bread in the catalog. 
+    - Users will be restricted to only be able to edit and delete their reviews only.
+    - Users must be logged in and have a completed Bread Profile before writing a review.
 
-5. Cart (CRUD) (Due 02/04/2021)
+6. Cart (CRUD) (Due 02/04/2021)
    - User can add to a cart, update, and remove any existing bread in their cart.
    - Users that are logged in can only access their own carts. 
    - Users can checkout simply with a 'Checkout' button
 
-6. Production README.md 
+7. Production README.md 
 
-**BONUS 7. Likes 
+**BONUS 8. Likes 
    - User can like the bread or existing reviews. 
 
 **BONUS 9. Bread Vendor 
    - Users can sign up to be a 'Bread Vendor' and create their own listings of bread on OkCroissant. 
    - Users can edit, delete existing listings on their shop.
 
-** 8. Search Feature 
+**BONUS 10. Search Feature 
    - Users can search type words on the search engine and will be presented with breads that match the words the user typed.
