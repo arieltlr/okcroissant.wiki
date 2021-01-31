@@ -43,7 +43,6 @@ Associations
 | `flour_type` | string    | Not null                   |
 | `flavor_profile` | string    | limit 500                    |
 | `filling` | string    | `allow_nil`                   |
-| `crust` | int   | limit 500                    |
 | `created_at`  | timestamp |                               |
 | `updated_at`  | timestamp |                               |
 
