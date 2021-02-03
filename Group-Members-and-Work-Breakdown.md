@@ -24,6 +24,7 @@
 * Wrap-up CSS - Ariel / Jane
 * Finish testing and debugging - Monica and Kai
 * Complete production readme - Jane
+* Fix image url on backend (/img/bread_images/paska.jpg) -Jane
 
 
 ## Feb 5
